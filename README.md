@@ -1,9 +1,9 @@
-🛍️ # Online Retail II – Data Cleaning & Machine Learning
+# 🛍️ Online Retail II – Data Cleaning & Machine Learning
 
 Este projeto utiliza o dataset Online Retail II, que contém transações de uma loja de varejo online sediada no Reino Unido entre 2009 e 2011.
 O objetivo principal é preparar o conjunto de dados para uso em modelos de Machine Learning, com foco em um fluxo robusto de limpeza, transformação e modelagem.
 
-🔑 ## Objetivos do Projeto
+## 🔑 Objetivos do Projeto
 
 - Realizar leitura correta das duas abas do arquivo original (2009-2010 e 2010-2011).
 
@@ -19,7 +19,7 @@ O objetivo principal é preparar o conjunto de dados para uso em modelos de Mach
 
 - Identificação de padrões de devolução/cancelamento.
 
-⚙️ ## Principais Etapas
+## ⚙️ Principais Etapas
 
 - Leitura e concatenação dos dados (duas abas Excel).
 
@@ -55,7 +55,7 @@ O objetivo principal é preparar o conjunto de dados para uso em modelos de Mach
 
 - Modelo baseline (Ridge Regression).
 
-📊 ## Tecnologias Utilizadas
+## 📊 Tecnologias Utilizadas
 
 - Python 3.10+
 
@@ -67,7 +67,7 @@ O objetivo principal é preparar o conjunto de dados para uso em modelos de Mach
 
 - Jupyter Notebook para exploração interativa
 
-📈 ## Próximos Passos
+## 📈 Próximos Passos
 
 - Testar abordagem RFM para análise de clientes.
 
